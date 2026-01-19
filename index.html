@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Librería del Museo | Libros, arte y cultura</title>
+  <meta name="description" content="Librería ubicada dentro de un museo: selección curada de libros, catálogos, regalos culturales y recomendaciones." />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#1f1e1b" />
+
+  <!-- Google Fonts (descargables desde fonts.google.com) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Libre+Baskerville:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">LM</div>
+        <div class="brand-text">
+          <p class="brand-title">Librería del Museo</p>
+          <p class="brand-subtitle">Libros · Arte · Cultura</p>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+          <span class="sr-only">Abrir menú</span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#seleccion">Selección</a></li>
+          <li><a href="#visita">Visita</a></li>
+          <li><a class="btn btn-small" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Una librería dentro del museo, pensada para seguir mirando.</h1>
+          <p>
+            Catálogos de exposiciones, ensayos, narrativa, álbum ilustrado y regalos culturales.
+            Selección curada para visitantes, coleccionistas y amantes del arte.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn" href="#galeria">Ver galería</a>
+            <a class="btn btn-ghost" href="#seleccion">Explorar selección</a>
+          </div>
+
+          <div class="hero-badges" role="list" aria-label="Ventajas">
+            <div class="badge" role="listitem">Curaduría editorial</div>
+            <div class="badge" role="listitem">Ediciones de museo</div>
+            <div class="badge" role="listitem">Atención cercana</div>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Destacado">
+          <div class="hero-card-top">
+            <p class="kicker">Esta semana</p>
+            <h2>Recomendación del librero</h2>
+          </div>
+          <div class="hero-card-body">
+            <p class="lead">
+              “Un título que acompaña la visita: historia, contexto y una edición cuidada.”
+            </p>
+            <ul class="checklist">
+              <li>Catálogos y libros de arte</li>
+              <li>Ensayo y pensamiento</li>
+              <li>Infantil ilustrado</li>
+            </ul>
+          </div>
+          <div class="hero-card-footer">
+            <a class="text-link" href="#contacto">Pregúntanos por disponibilidad</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY / CAROUSEL -->
+    <section id="galeria" class="section">
+      <div class="container section-head">
+        <div>
+          <h2>Galería</h2>
+          <p class="muted">Espacios para tus fotos. Cambia las imágenes en la carpeta <strong>/images</strong>.</p>
+        </div>
+        <div class="section-actions">
+          <button class="btn btn-ghost" type="button" data-carousel="prev">Anterior</button>
+          <button class="btn btn-ghost" type="button" data-carousel="next">Siguiente</button>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="carousel" data-carousel-root>
+          <div class="carousel-viewport" aria-label="Carrusel de fotos">
+            <div class="carousel-track" data-carousel-track>
+              <!-- IMPORTANTE JANA:
+                   Sustituye estos archivos por tus fotos reales manteniendo los nombres,
+                   o edita aquí los nombres si lo prefieres. -->
+              <figure class="carousel-slide">
+                <img src="images/andrew-graham-book.jpg" alt="The definitive visual story art de Andrew Graham" loading="lazy" />
+                <figcaption>The definitive visual story art - Andrew Graham</figcaption>
+              </figure>
+
+              <figure class="carousel-slide">
+                <img src="images/slide-1.jpg" alt="Sophia by Eisenstaedt" loading="lazy" />
+                <figcaption>Sophia by Eisenstaedt</figcaption>
+              </figure>
+
+              <figure class="carousel-slide">
+                <img src="images/slide-2.jpg" alt="EXTRA BOLD" loading="lazy" />
+                <figcaption>EXTRA BOLD</figcaption>
+              </figure>
+
+              <figure class="carousel-slide">
+                <img src="images/slide-3.jpg" alt="Detalle de una estantería con libros y objetos culturales" loading="lazy" />
+                <figcaption>Selección curada</figcaption>
+              </figure>
+
+              <figure class="carousel-slide">
+                <img src="images/slide-4.jpg" alt="Zona de regalos culturales y papelería" loading="lazy" />
+                <figcaption>Regalos culturales</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="carousel-controls" aria-label="Controles del carrusel">
+            <button class="icon-btn" type="button" data-carousel="prev" aria-label="Foto anterior">‹</button>
+            <div class="dots" data-carousel-dots aria-label="Indicadores del carrusel"></div>
+            <button class="icon-btn" type="button" data-carousel="next" aria-label="Foto siguiente">›</button>
+          </div>
+
+          <div class="carousel-meta">
+            <label class="toggle">
+              <input type="checkbox" data-carousel-autoplay checked />
+              <span>Reproducción automática</span>
+            </label>
+            <span class="muted small">También puedes usar el teclado: flechas izquierda/derecha.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTION -->
+    <section id="seleccion" class="section section-alt">
+      <div class="container">
+        <h2>Selección</h2>
+        <p class="muted">Bloques editables para presentar categorías. Cambia textos libremente.</p>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Catálogos & exposiciones</h3>
+            <p>Ediciones del museo, catálogos y libros relacionados con la programación actual.</p>
+            <ul class="mini-list">
+              <li>Fotografía</li>
+              <li>Arte moderno</li>
+              <li>Patrimonio</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Ensayo & pensamiento</h3>
+            <p>Filosofía, estética, historia cultural y textos clave para ampliar la visita.</p>
+            <ul class="mini-list">
+              <li>Crítica y teoría</li>
+              <li>Historia del arte</li>
+              <li>Humanidades</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Infantil ilustrado</h3>
+            <p>Álbumes ilustrados y libros para descubrir el museo con mirada curiosa.</p>
+            <ul class="mini-list">
+              <li>Creatividad</li>
+              <li>Aprendizaje visual</li>
+              <li>Regalos</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section id="visita" class="section">
+      <div class="container visit-grid">
+        <div>
+          <h2>Visita</h2>
+          <p class="muted">
+            Sustituye estos datos por los reales. Si el museo tiene web oficial, enlázala aquí.
+          </p>
+
+          <div class="info-grid">
+            <div class="info">
+              <h3>Horario</h3>
+              <p>Lunes a domingo: 10:00–19:00<br><span class="muted small">* Horario de ejemplo</span></p>
+            </div>
+            <div class="info">
+              <h3>Ubicación</h3>
+              <p>Museo (Nombre), Planta 0<br>Ciudad</p>
+            </div>
+            <div class="info">
+              <h3>Servicios</h3>
+              <p>Envoltorio de regalo, reservas, recomendaciones personalizadas.</p>
+            </div>
+          </div>
+
+          <a class="btn" href="#contacto">Cómo llegar / contacto</a>
+        </div>
+
+        <aside class="quote">
+          <p class="quote-text">
+            “Una buena librería no sólo vende libros: prolonga la experiencia del lugar.”
+          </p>
+          <p class="quote-author">— Nota editorial</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contacto" class="section section-alt">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contacto</h2>
+          <p class="muted">Coloca aquí los datos reales. Si aún no los tienes, deja el texto como “Próximamente”.</p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <h3>Correo</h3>
+              <p><a href="mailto:info@tulibreria.com">info@tulibreria.com</a></p>
+            </div>
+            <div class="contact-card">
+              <h3>Teléfono</h3>
+              <p><a href="tel:+34000000000">+34 000 000 000</a></p>
+            </div>
+            <div class="contact-card">
+              <h3>Redes</h3>
+              <p>
+                <a href="#" aria-label="Instagram (enlace de ejemplo)">Instagram</a>
+                <span class="muted">·</span>
+                <a href="#" aria-label="Facebook (enlace de ejemplo)">Facebook</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <form class="form" aria-label="Formulario de contacto (demo)" onsubmit="return false;">
+          <label>
+            Nombre
+            <input type="text" placeholder="Tu nombre" autocomplete="name" />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="tucorreo@ejemplo.com" autocomplete="email" />
+          </label>
+          <label>
+            Mensaje
+            <textarea rows="4" placeholder="Cuéntanos qué buscas"></textarea>
+          </label>
+          <button class="btn" type="submit">Enviar (demo)</button>
+          <p class="muted small">Este formulario es de demostración (no envía emails). Si quieres que envíe, dímelo y te indico opciones sin base de datos.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Librería del Museo. Todos los derechos reservados.</p>
+      <p class="muted small">Hecho con HTML, CSS y JavaScript. Sin base de datos.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
